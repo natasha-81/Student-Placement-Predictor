@@ -13,7 +13,7 @@ import warnings
 warnings.filterwarnings('ignore')
 
 sns.set_style("whitegrid")
-OUT = "/home/claude/outputs_real"
+OUT = "/home/outputs_real"
 
 # ---------------- Load & prep (same as train.py) ----------------
 df = pd.read_csv("/home/claude/archive8/Placement_Data_Full_Class.csv")
